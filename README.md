@@ -1,11 +1,16 @@
 LANDING PAGE
 A simple langing page build as part of my TOP curriculum. the main focus was to practice flexbox for layout design.
+
 BUILT WITH:
 HTML, CSS, flexbox
+
 CHALLENGES
 My CSS file could be better organized.
+
 ACKNOWLEDGEMENTS
+
 Special thanks to photographers whose images i used
+
 Street img:Photo by <a href="https://unsplash.com/@joshhild?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash">Josh Hild</a> on <a href="https://unsplash.com/photos/city-street-with-buildings-and-decorative-spheres-4UUys0-lJZc?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash">Unsplash</a>
 
 kitten1 img:Photo by <a href="https://unsplash.com/@l_oan?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash">Loan</a> on <a href="https://unsplash.com/photos/silver-tabby-kitten-on-floor-7AIDE8PrvA0?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash">Unsplash</a>
