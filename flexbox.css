@@ -157,7 +157,14 @@ button {
     border-color: #f9faf8;
 }
 
-
+.footer {
+    height: 80px;
+    background-color: #1f2937;
+    color: #e5e7eb;
+    display: flex;
+    justify-content: center;
+    align-items:center;
+}
 
 
 
