@@ -79,6 +79,7 @@ button {
 
 .section-2 {
     /* border: 3px solid black; */
+    margin-bottom: 80px;
     display:flex;
     flex-direction: column;
 }
@@ -86,7 +87,7 @@ button {
 .section-2 img {
     width:200px;
     height:200px;
-    border:5px solid #8a4a19;
+    border:5px solid #ca5a04;
     border-radius: 16px;
 }
 
@@ -116,4 +117,26 @@ button {
 
 .text-cat {
     text-align: center;
+}
+
+.section-3 {
+    /* border: 3px solid black; */
+    background-color: #e5e7eb;
+    padding: 80px 140px;
+    display: flex;
+    flex-direction: column;
+}
+
+.quote {
+    font-size: 36px;
+    color: #1f2937;
+    font-weight: 300;
+}
+
+.said-by {
+    font-size: 16px;
+    font-weight: 700;
+    margin-top: 8px;
+    display: flex;
+    justify-content: flex-end;
 }
